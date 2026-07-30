@@ -1,0 +1,8 @@
+{
+  "name": "Remix Araba Yarışı",
+  "description": "Jetpack Compose ile yazılmış eğlenceli ve heyecanlı bir 2D retro araba yarışı oyunu. Engellerden kaç, coinleri topla, arabanı özelleştir ve yüksek skora ulaş!",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
